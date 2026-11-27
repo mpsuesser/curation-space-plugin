@@ -2,7 +2,7 @@
   "mcpServers": {
     "curation-space": {
       "type": "http",
-      "url": "https://mcp.curation.space/mcp"
+      "url": "https://mcp.curation.space/mcp/claude"
     }
   }
 }
