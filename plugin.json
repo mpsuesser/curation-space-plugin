@@ -1,0 +1,37 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "curation-space",
+  "version": "1.1.0",
+  "description": "Curate lists of links and manage delivery from your agent.",
+  "author": {
+    "name": "Curation Space",
+    "email": "support@curation.space",
+    "url": "https://curation.space"
+  },
+  "homepage": "https://curation.space/about/agents/connect-your-agent",
+  "license": "MIT",
+  "keywords": ["curation", "links", "bookmarks", "reading", "delivery"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Curation Space",
+        "shortDescription": "Curate lists of links",
+        "longDescription": "Curation Space is where people keep the links they would recommend, in named, ordered collections called curations, with a note in their own words beside each link. Curate lists of links and manage delivery from your agent.",
+        "developerName": "Curation Space",
+        "category": "Productivity",
+        "capabilities": [
+          "Create curations and add, annotate, and order their links",
+          "Search public curations, curators, and links",
+          "Keep a curation current from a feed or sitemap",
+          "Set up delivery by email, text, phone call, webhook, or agent"
+        ],
+        "websiteURL": "https://curation.space",
+        "supportURL": "https://curation.space/about/agents/connect-your-agent",
+        "privacyPolicyURL": "https://curation.space/privacy",
+        "termsOfServiceURL": "https://curation.space/terms",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}

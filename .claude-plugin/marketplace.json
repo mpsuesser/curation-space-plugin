@@ -1,0 +1,17 @@
+{
+  "name": "curation-space",
+  "owner": {
+    "name": "Curation Space",
+    "url": "https://curation.space"
+  },
+  "metadata": {
+    "description": "The Curation Space plugin for Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "curation-space",
+      "source": "./",
+      "description": "Curate lists of links and manage delivery from your agent."
+    }
+  ]
+}
