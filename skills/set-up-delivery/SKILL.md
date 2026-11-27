@@ -27,7 +27,7 @@ Make the destination before the channel, so the channel can take its id as `dest
 
 For texts, set `recurringConsent` to `true` only after the person has explicitly agreed to recurring automated texts with links from the curators and curations they chose. Verifying the number is not that agreement.
 
-**Webhook.** `create_webhook_destination` takes the HTTPS URL the receiving tool issued, such as n8n, Make, or Zapier. Each delivery arrives as a signed JSON `POST`. The URL is a credential and is never shown again in full. Each new `id` creates another destination, so check `list_webhook_destinations` before creating one, and reuse the `id` when retrying.
+**Webhook.** `create_webhook_destination` takes the HTTPS URL the receiving tool issued, such as n8n, Make, or Zapier. Each delivery arrives as a signed JSON `POST`. The URL is never shown again in full. When the receiver verifies signatures or requires its own request headers, give the person the `settingsUrl` from the result: they copy the signing secret and set the headers on that page, never in the conversation. Each new `id` creates another destination, so check `list_webhook_destinations` before creating one, and reuse the `id` when retrying.
 
 **Agent.** An MCP connection alone is not enough to receive Agent deliveries. The receiving harness must support MCP Events with a webhook callback; otherwise use a Webhook destination with a receiving URL. Check that support before creating anything. `create_agent_destination` returns the `destinationId`, `setupId`, and `generation` for the receiver's `delivery.ready` subscription and webhook verification. Passing an existing `channelId` moves that channel's deliveries to the new destination, where they wait until a receiver connects.
 
