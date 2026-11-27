@@ -1,8 +1,8 @@
 {
   "name": "curation-space",
   "displayName": "Curation Space",
-  "version": "1.1.0",
-  "description": "Curate lists of links and manage delivery from your agent.",
+  "version": "1.1.1",
+  "description": "Curate lists of links and manage link deliveries from your agent.",
   "author": {
     "name": "Curation Space",
     "email": "support@curation.space",

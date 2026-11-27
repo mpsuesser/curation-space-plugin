@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "curation-space",
-  "version": "1.1.0",
-  "description": "Curate lists of links and manage delivery from your agent.",
+  "version": "1.1.1",
+  "description": "Curate lists of links and manage link deliveries from your agent.",
   "author": {
     "name": "Curation Space",
     "email": "support@curation.space",
@@ -16,7 +16,7 @@
       "interface": {
         "displayName": "Curation Space",
         "shortDescription": "Curate lists of links",
-        "longDescription": "Curation Space is where people keep the links they would recommend, in named, ordered collections called curations, with a note in their own words beside each link. Curate lists of links and manage delivery from your agent.",
+        "longDescription": "Curation Space is where people keep the links they would recommend, in named, ordered collections called curations, with a note in their own words beside each link. Curate lists of links and manage link deliveries from your agent.",
         "developerName": "Curation Space",
         "category": "Productivity",
         "capabilities": [

@@ -11,7 +11,7 @@
     {
       "name": "curation-space",
       "source": "./",
-      "description": "Curate lists of links and manage delivery from your agent."
+      "description": "Curate lists of links and manage link deliveries from your agent."
     }
   ]
 }
