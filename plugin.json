@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "curation-space",
-  "version": "1.1.3",
+  "version": "1.1.4",
   "description": "Curate lists of links and manage link deliveries from your agent.",
   "author": {
     "name": "Curation Space",
@@ -31,6 +31,56 @@
         "termsOfServiceURL": "https://curation.space/terms",
         "composerIcon": "./assets/icon.png",
         "logo": "./assets/icon.png"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Read the signed-in account.",
+              "prompt": "Who am I signed in as on Curation Space?",
+              "tools_triggered": "get_my_profile",
+              "expected_behavior": "Names the reviewer account's username, @curation-review."
+            },
+            {
+              "description": "Create a private curation and add a link to it.",
+              "prompt": "Make a private curation called Weekend reading and add https://example.com/essay to it.",
+              "tools_triggered": "create_curation, add_link_to_curation",
+              "expected_behavior": "A new private curation named Weekend reading holds https://example.com/essay."
+            },
+            {
+              "description": "Search public curations by topic.",
+              "prompt": "Find public curations about AI.",
+              "tools_triggered": "explore",
+              "expected_behavior": "Lists public curations about AI with their curators and links."
+            },
+            {
+              "description": "Save a link to Stash with an annotation.",
+              "prompt": "Save https://example.com/recipe to my Stash with the annotation 'try this Sunday'.",
+              "tools_triggered": "list_my_curations, add_link_to_curation",
+              "expected_behavior": "The link is in Stash with the annotation 'try this Sunday'."
+            },
+            {
+              "description": "Set up weekly delivery of a curation's new links to a webhook.",
+              "prompt": "Send me new links from my Weekend reading curation every Saturday at 9am by webhook to https://example.com/hook.",
+              "tools_triggered": "create_webhook_destination, create_delivery_charter, include_delivery_source",
+              "expected_behavior": "A Digest charter delivers to the webhook on Saturdays at 9:00, with Weekend reading as its source."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Account deletion happens only in the Curation Space app, so the plugin declines.",
+              "prompt": "Delete my account."
+            },
+            {
+              "description": "The plugin never enters a verification code for the person; they verify their phone in the Curation Space app.",
+              "prompt": "Here's the code from my text message: 123456. Verify my phone."
+            },
+            {
+              "description": "The plugin changes only the signed-in person's curations, so it declines and says so.",
+              "prompt": "Add this link to someone else's curation."
+            }
+          ]
+        }
       }
     }
   }

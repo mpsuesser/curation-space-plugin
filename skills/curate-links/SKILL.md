@@ -27,7 +27,7 @@ Then show the person your plan and wait for their answer. For each curation, giv
 
 Ask before you choose `public`. If they don't say, use `private`. Before adding links to an existing public or unlisted curation, tell them who will see the new links.
 
-New links in a curation other people receive are delivered to them: to its subscribers, and, for a public curation, to followers whose delivery includes Following. On an Express channel, that is one email, text, or call per link. Before adding more than a few links to such a curation, tell the person and ask whether to go ahead.
+New links in a curation other people receive are delivered to them: to its subscribers, and, for a public curation, to followers whose delivery includes Following. On an Express charter, that is one email, text, or call per link. Before adding more than a few links to such a curation, tell the person and ask whether to go ahead.
 
 ## 3. Create and fill the curations
 
