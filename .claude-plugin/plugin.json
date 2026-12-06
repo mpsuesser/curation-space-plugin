@@ -1,7 +1,7 @@
 {
   "name": "curation-space",
   "displayName": "Curation Space",
-  "version": "1.1.6",
+  "version": "1.1.7",
   "description": "Curate lists of links and manage link deliveries from your agent.",
   "author": {
     "name": "Curation Space",
@@ -11,7 +11,6 @@
   "homepage": "https://curation.space/about/agents/connect-your-agent",
   "license": "MIT",
   "keywords": ["curation", "links", "bookmarks", "reading", "delivery"],
-  "icon": "./assets/icon.png",
   "documentationUrl": "https://curation.space/about/agents/connect-your-agent",
   "privacyPolicyUrl": "https://curation.space/privacy",
   "termsOfServiceUrl": "https://curation.space/terms"
